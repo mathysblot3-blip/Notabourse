@@ -537,6 +537,7 @@ FTSE MIB,A2A.MI,A2A,a2a
 FTSE MIB,AMP.MI,Amplifon,amplifon
 FTSE MIB,AVIO.MI,Avio,avio
 FTSE MIB,AZM.MI,Azimut,azimut
+FTSE MIB,BGN.MI,Banca Generali,bancagenerali
 FTSE MIB,BMED.MI,Banca Mediolanum,bancamediolanum
 FTSE MIB,BMPS.MI,Banca Monte dei Paschi di Siena,bancamontedeipaschidisiena
 FTSE MIB,BAMI.MI,Banco BPM,bancobpm
@@ -554,15 +555,14 @@ FTSE MIB,HER.MI,Hera,hera
 FTSE MIB,ISP.MI,Intesa Sanpaolo,intesasanpaolo
 FTSE MIB,INW.MI,INWIT,inwit
 FTSE MIB,IG.MI,Italgas,italgas
-FTSE MIB,IVG.MI,Iveco,iveco
 FTSE MIB,LDO.MI,Leonardo,leonardo
 FTSE MIB,LTMC.MI,Lottomatica Group,lottomatica
 FTSE MIB,MB.MI,Mediobanca,mediobanca
 FTSE MIB,MONC.MI,Moncler,moncler
 FTSE MIB,NEXI.MI,Nexi,nexi
+FTSE MIB,PIRC.MI,Pirelli & C.,pirellic
 FTSE MIB,PST.MI,Poste italiane,posteitaliane
 FTSE MIB,PRY.MI,Prysmian,prysmian
-FTSE MIB,REC.MI,Recordati,recordati
 FTSE MIB,SPM.MI,Saipem,saipem
 FTSE MIB,SRG.MI,Snam,snam
 FTSE MIB,STLAM.MI,Stellantis,stellantis
